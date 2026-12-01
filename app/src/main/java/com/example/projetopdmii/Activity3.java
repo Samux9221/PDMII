@@ -81,6 +81,7 @@ public class Activity3 extends AppCompatActivity implements View.OnClickListener
                 if(menuItem.getItemId() == R.id.idhome){
                     drawer.closeDrawers();
                     startActivity(new Intent(Activity3.this, TelaHome.class));
+                    pararMusica();
                     return true;
                 };
                 if(menuItem.getItemId() == R.id.idtela03){
@@ -90,6 +91,19 @@ public class Activity3 extends AppCompatActivity implements View.OnClickListener
                 if(menuItem.getItemId() == R.id.idmusica){
                     drawer.closeDrawers();
                     startActivity(new Intent(Activity3.this, Tela02.class));
+                    pararMusica();
+                    return true;
+                };
+                if(menuItem.getItemId() == R.id.idsobre){
+                    drawer.closeDrawers();
+                    startActivity(new Intent(Activity3.this, telaSobre.class));
+                    pararMusica();
+                    return true;
+                };
+                if(menuItem.getItemId() == R.id.idquiz){
+                    drawer.closeDrawers();
+                    startActivity(new Intent(Activity3.this, Activity4.class));
+                    pararMusica();
                     return true;
                 };
 
@@ -111,6 +125,11 @@ public class Activity3 extends AppCompatActivity implements View.OnClickListener
         viewPager.setAdapter(adapter);
     }
 
+    public void pararMusica(){
+        mediaPlayer.stop();
+        mediaPlayer.release(); //desocupar memoria
+        mediaPlayer = null; //desfazemos aquele objeto que uma vez iniciamos
+    }
 
     @Override
     public void onClick(View view) {

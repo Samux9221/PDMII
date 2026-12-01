@@ -103,6 +103,16 @@ public class Tela02 extends AppCompatActivity implements MediaPlayer.OnCompletio
                     drawer.closeDrawers();
                     return false;
                 };
+                if(menuItem.getItemId() == R.id.idsobre){
+                    drawer.closeDrawers();
+                    startActivity(new Intent(Tela02.this, telaSobre.class));
+                    return true;
+                };
+                if(menuItem.getItemId() == R.id.idquiz){
+                    drawer.closeDrawers();
+                    startActivity(new Intent(Tela02.this, Activity4.class));
+                    return true;
+                };
 
                 return false;
             }

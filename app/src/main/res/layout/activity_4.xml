@@ -8,15 +8,17 @@
     tools:context=".Activity4">
 
     <LinearLayout
+        android:id="@+id/linearLayout"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:background="#073040"
         android:orientation="vertical">
 
         <androidx.appcompat.widget.Toolbar
             android:id="@+id/toolbar3"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="?attr/colorPrimary"
+            android:background="#EB9D0C"
             android:minHeight="?attr/actionBarSize"
             android:theme="?attr/actionBarTheme" />
 
@@ -26,7 +28,7 @@
             android:layout_marginLeft="20dp"
             android:layout_marginTop="20dp"
             android:layout_marginRight="20dp"
-            app:cardBackgroundColor="#A9A4A4"
+            app:cardBackgroundColor="#F8F7F7"
             app:cardCornerRadius="20dp">
 
             <LinearLayout
@@ -45,14 +47,16 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="TextView" />
+                        android:text="TextView"
+                        android:textSize="20sp" />
 
                     <TextView
                         android:id="@+id/textView5"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="TextView" />
+                        android:text="TextView"
+                        android:textSize="20sp" />
                 </LinearLayout>
 
                 <LinearLayout
@@ -64,7 +68,8 @@
                         android:id="@+id/textView6"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="TextView" />
+                        android:text="TextView"
+                        android:textSize="20sp" />
                 </LinearLayout>
 
                 <LinearLayout
@@ -89,7 +94,7 @@
             android:layout_marginLeft="20dp"
             android:layout_marginTop="20dp"
             android:layout_marginRight="20dp"
-            app:cardBackgroundColor="#A9A4A4"
+            app:cardBackgroundColor="#F8F7F7"
             app:cardCornerRadius="20dp">
 
             <TextView
@@ -97,7 +102,8 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_margin="15dp"
-                android:text="TextView" />
+                android:text="TextView"
+                android:textSize="20sp" />
         </androidx.cardview.widget.CardView>
 
         <androidx.cardview.widget.CardView
@@ -106,10 +112,11 @@
             android:layout_marginLeft="20dp"
             android:layout_marginTop="20dp"
             android:layout_marginRight="20dp"
-            app:cardBackgroundColor="#A9A4A4"
+            app:cardBackgroundColor="#F8F7F7"
             app:cardCornerRadius="20dp">
 
             <RadioGroup
+                android:id="@+id/radioGroup"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content">
 
@@ -117,25 +124,29 @@
                     android:id="@+id/radioButton"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="RadioButton" />
+                    android:text="RadioButton"
+                    android:textSize="20sp" />
 
                 <RadioButton
                     android:id="@+id/radioButton2"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="RadioButton" />
+                    android:text="RadioButton"
+                    android:textSize="20sp" />
 
                 <RadioButton
                     android:id="@+id/radioButton3"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="RadioButton" />
+                    android:text="RadioButton"
+                    android:textSize="20sp" />
 
                 <RadioButton
                     android:id="@+id/radioButton4"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="RadioButton" />
+                    android:text="RadioButton"
+                    android:textSize="20sp" />
             </RadioGroup>
         </androidx.cardview.widget.CardView>
 
@@ -145,7 +156,7 @@
             android:layout_marginLeft="20dp"
             android:layout_marginTop="20dp"
             android:layout_marginRight="20dp"
-            app:cardBackgroundColor="#A9A4A4"
+            app:cardBackgroundColor="#F8F7F7"
             app:cardCornerRadius="20dp">
 
             <LinearLayout
@@ -159,13 +170,13 @@
                     android:id="@+id/button"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Button" />
+                    android:text="Verificar" />
 
                 <Button
                     android:id="@+id/button4"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Button" />
+                    android:text="Próximo" />
             </LinearLayout>
 
         </androidx.cardview.widget.CardView>

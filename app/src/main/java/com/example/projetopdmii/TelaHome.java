@@ -29,7 +29,7 @@ public class TelaHome extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_tela_home);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.idlinear), (v, insets) -> {
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.idlinearsobre), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
@@ -51,12 +51,22 @@ public class TelaHome extends AppCompatActivity {
                 };
                 if(menuItem.getItemId() == R.id.idtela03){
                     drawerLayout.closeDrawers();
-                    startActivity(new Intent(TelaHome.this, Tela02.class));
+                    startActivity(new Intent(TelaHome.this, Activity3.class));
                     return true;
                 };
                 if(menuItem.getItemId() == R.id.idmusica){
                     drawerLayout.closeDrawers();
-                    startActivity(new Intent(TelaHome.this, Activity3.class));
+                    startActivity(new Intent(TelaHome.this, Tela02.class));
+                    return true;
+                };
+                if(menuItem.getItemId() == R.id.idsobre){
+                    drawerLayout.closeDrawers();
+                    startActivity(new Intent(TelaHome.this, telaSobre.class));
+                    return true;
+                };
+                if(menuItem.getItemId() == R.id.idquiz){
+                    drawerLayout.closeDrawers();
+                    startActivity(new Intent(TelaHome.this, Activity4.class));
                     return true;
                 };
 

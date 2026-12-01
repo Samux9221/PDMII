@@ -5,7 +5,7 @@
     android:id="@+id/iddrawer"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#1B3845"
+    android:background="#1E4454"
     android:orientation="vertical"
     tools:context=".Activity3">
 
@@ -19,7 +19,7 @@
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="70dp"
-            android:background="#061923"
+            android:background="#365F71"
             android:minHeight="?attr/actionBarSize"
             android:theme="?attr/actionBarTheme" />
 
